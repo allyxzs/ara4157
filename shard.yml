@@ -1,0 +1,10 @@
+name: ara4157
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hygiene & Bathing Caregiver — Daily-care assistant for hygiene & bathing with a checklist, notes and warning signs (ARA 4157, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4157:
+    main: src/main.cr
